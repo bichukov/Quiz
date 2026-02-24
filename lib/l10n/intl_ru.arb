@@ -1,0 +1,18 @@
+{
+  "my_text": "Такой та текст",
+  "auth": "Авторизация",
+  "sign_in": "Войти",
+  "registr": "Зарегистрироваться",
+  "registr_2": "Регистрация",
+  "email": "Email",
+  "password": "Password",
+  "sign_in_message": "Для авторизации введите почту и пароль",
+  "registration": "Регистрация",
+  "main_screen": "Главная",
+  "start": "Начать",
+  "profile": "Профиль",
+  "sign_out": "Выйти",
+  "categories": "Категории",
+  "quiz": "Викторина",
+  "questins_number": "Вопрос {index}/{count}"
+}
